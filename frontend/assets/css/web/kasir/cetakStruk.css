@@ -1,0 +1,739 @@
+/* ARTHA - Cetak Struk */
+
+:root {
+    --receipt-navy: #192D78;
+    --receipt-text: #34415B;
+    --receipt-muted: #71809A;
+    --receipt-border: #DCE3EE;
+    --receipt-background: #FFFFFF;
+    --receipt-page-background: #FFFDF0;
+}
+
+/* Area Struk */
+
+.receipt-area {
+    width: min(100%, 560px);
+    margin: 8px auto 0;
+    box-sizing: border-box;
+}
+
+/* Kertas Struk */
+
+.receipt-paper {
+    width: 100%;
+
+    height: auto;
+    min-height: 0;
+    max-height: none;
+
+    margin: 0;
+    padding: 28px 30px;
+
+    box-sizing: border-box;
+
+    background: var(--receipt-background);
+
+    border: 1px solid var(--receipt-border);
+    border-radius: 9px;
+
+    color: var(--receipt-text);
+    font-family: var(--font-primary, "Poppins", sans-serif);
+
+    box-shadow: none;
+    overflow: visible;
+}
+
+/* Header Struk */
+
+.receipt-paper h2 {
+    margin: 0;
+
+    color: var(--receipt-navy);
+
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1px;
+
+    text-align: center;
+}
+
+.receipt-subtitle {
+    margin: 4px 0 20px;
+
+    color: var(--receipt-muted);
+
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+/* Garis Pemisah */
+
+.receipt-dash {
+    display: block;
+
+    width: 100%;
+    height: 0;
+
+    margin: 18px 0;
+
+    border: 0;
+    border-top: 1px dashed #D5DDE8;
+
+    box-sizing: border-box;
+}
+
+/* Baris Informasi dan Produk */
+
+.receipt-line {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 14px;
+
+    width: 100%;
+    min-width: 0;
+
+    margin: 12px 0;
+
+    color: var(--receipt-text);
+
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.65;
+
+    box-sizing: border-box;
+}
+
+/* Label atau Nama Produk */
+
+.receipt-line> :first-child {
+    flex: 1;
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+    word-break: normal;
+
+    text-align: left;
+}
+
+/* Harga atau Nilai Transaksi */
+
+.receipt-line> :last-child {
+    flex-shrink: 0;
+
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Daftar Produk */
+
+#receipt-items {
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+    min-height: 0;
+    max-height: none;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: visible;
+}
+
+#receipt-items .receipt-line {
+    margin: 12px 0;
+}
+
+/* Total Transaksi */
+
+.receipt-line.total {
+    margin-top: 18px;
+    padding-top: 14px;
+
+    border-top: 1px solid var(--receipt-border);
+
+    color: var(--receipt-navy);
+    font-weight: 700;
+}
+
+.receipt-line.total> :first-child,
+.receipt-line.total> :last-child {
+    color: var(--receipt-navy);
+    font-weight: 700;
+}
+
+/* Footer Struk */
+
+.receipt-thanks {
+    margin: 20px 0 0;
+    padding-top: 18px;
+
+    border-top: 1px dashed #D5DDE8;
+
+    color: var(--receipt-muted);
+
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.6;
+
+    text-align: center;
+}
+
+
+/* Tombol Aksi Struk */
+
+.receipt-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.receipt-actions a,
+.receipt-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+
+    padding: 10px 12px;
+
+    box-sizing: border-box;
+
+    background: #192D78;
+    color: #FFFFFF;
+
+    border: 1px solid #192D78;
+    border-radius: 8px;
+
+    font-family: var(--font-primary, "Poppins", sans-serif);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Efek Hover */
+
+.receipt-actions a:hover,
+.receipt-actions button:hover:not(:disabled) {
+    background: #294C9B;
+    color: #FFFFFF;
+
+    border-color: #294C9B;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 12px rgba(25, 45, 120, 0.15);
+}
+
+/* Saat Tombol Ditekan */
+
+.receipt-actions a:active,
+.receipt-actions button:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Fokus Keyboard */
+
+.receipt-actions a:focus-visible,
+.receipt-actions button:focus-visible {
+    outline: 2px solid #E8BE45;
+    outline-offset: 3px;
+}
+
+/* Tombol Nonaktif */
+
+.receipt-actions button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Ikon Tombol */
+
+.receipt-actions img {
+    display: block;
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+/* Salinan Struk untuk PDF */
+
+.receipt-pdf-export {
+    display: block;
+
+    width: 80mm !important;
+    min-width: 0 !important;
+    max-width: none !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 8mm !important;
+
+    box-sizing: border-box !important;
+    position: static !important;
+
+    background: #FFFFFF !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+
+    color: var(--receipt-text);
+
+    overflow: visible !important;
+}
+
+/* Header PDF */
+
+.receipt-pdf-export h2 {
+    margin: 0;
+
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    color: var(--receipt-navy);
+    text-align: center;
+}
+
+.receipt-pdf-export .receipt-subtitle {
+    margin: 4px 0 16px;
+
+    font-size: 10px;
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+/* Baris PDF */
+
+.receipt-pdf-export .receipt-line {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    width: 100%;
+    min-width: 0;
+
+    margin: 10px 0;
+
+    font-size: 10px;
+    line-height: 1.6;
+
+    box-sizing: border-box;
+}
+
+.receipt-pdf-export .receipt-line> :first-child {
+    flex: 1;
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+    word-break: normal;
+
+    text-align: left;
+}
+
+.receipt-pdf-export .receipt-line> :last-child {
+    flex-shrink: 0;
+
+    white-space: nowrap;
+    text-align: right;
+}
+
+/* Daftar Produk PDF */
+
+.receipt-pdf-export #receipt-items {
+    display: block;
+
+    width: 100%;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    padding: 0;
+
+    overflow: visible !important;
+}
+
+.receipt-pdf-export #receipt-items .receipt-line {
+    margin: 9px 0;
+}
+
+/* Garis Pemisah PDF */
+
+.receipt-pdf-export .receipt-dash {
+    width: 100%;
+
+    margin: 14px 0;
+
+    border-top: 1px dashed #D5DDE8;
+}
+
+/* Total PDF */
+
+.receipt-pdf-export .receipt-line.total {
+    margin-top: 14px;
+    padding-top: 12px;
+
+    border-top: 1px solid #DCE3EE;
+
+    font-weight: 700;
+}
+
+/* Footer PDF */
+
+.receipt-pdf-export .receipt-thanks {
+    margin-top: 16px;
+    padding-top: 14px;
+
+    font-size: 10px;
+    line-height: 1.6;
+
+    text-align: center;
+
+    border-top: 1px dashed #D5DDE8;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .receipt-area {
+        width: min(100%, 520px);
+    }
+
+    .receipt-paper {
+        padding: 26px 25px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .receipt-area {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .receipt-paper {
+        width: 100%;
+        padding: 24px 20px;
+        border-radius: 13px;
+    }
+
+    .receipt-paper h2 {
+        font-size: 23px;
+    }
+
+    .receipt-subtitle {
+        font-size: 13px;
+        margin-bottom: 22px;
+    }
+
+    .receipt-line {
+        gap: 10px;
+        margin: 14px 0;
+        font-size: 13px;
+    }
+
+    #receipt-items .receipt-line {
+        margin: 12px 0;
+    }
+
+    .receipt-thanks {
+        font-size: 12px;
+    }
+
+    .receipt-actions {
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+        margin-top: 16px;
+    }
+
+    .receipt-actions a,
+    .receipt-actions button {
+        width: 100%;
+        min-height: 48px;
+        font-size: 14px;
+    }
+
+    .receipt-pdf-export {
+        width: 80mm !important;
+        padding: 8mm !important;
+    }
+
+    .receipt-pdf-export h2 {
+        font-size: 18px;
+    }
+
+    .receipt-pdf-export .receipt-line {
+        font-size: 10px;
+        margin: 10px 0;
+    }
+
+}
+
+/* Mobile Kecil */
+
+@media (max-width: 380px) {
+
+    .receipt-paper {
+        padding: 20px 16px;
+    }
+
+    .receipt-line {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .receipt-paper h2 {
+        font-size: 20px;
+    }
+
+}
+
+/* Pengaturan Cetak Browser */
+@page {
+    margin: 10mm;
+    size: auto;
+}
+
+@media print {
+
+    /* Reset tampilan cetak */
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box !important;
+        writing-mode: horizontal-tb !important;
+    }
+
+    html,
+    body {
+        width: auto !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+    }
+
+    body.cashier-page {
+        display: block !important;
+    }
+
+    /* Hilangkan komponen navigasi */
+    .sidebar,
+    .sidebar-overlay,
+    .sidebar-checkbox,
+    .dashboard-header,
+    .mobile-page-title,
+    .receipt-actions {
+        display: none !important;
+    }
+
+    /* Reset layout dashboard */
+    .dashboard-layout {
+        display: block !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .main-content {
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: none !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+    }
+
+    /* Area struk */
+    .receipt-area {
+        display: block !important;
+        width: 80mm !important;
+        min-width: 80mm !important;
+        max-width: 80mm !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+    }
+
+    /* Kertas struk */
+    .receipt-paper {
+        display: block !important;
+
+        width: 80mm !important;
+        min-width: 80mm !important;
+        max-width: 80mm !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+
+        margin: 0 !important;
+        padding: 8mm !important;
+
+        box-sizing: border-box !important;
+
+        background: #FFFFFF !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+
+        overflow: visible !important;
+
+        font-family: Arial, sans-serif !important;
+    }
+
+    /* Header struk */
+    .receipt-paper h2 {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    .receipt-subtitle {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    /* PENTING:
+       Memastikan setiap baris tersusun horizontal */
+    .receipt-paper .receipt-line {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+
+        align-items: flex-start !important;
+        justify-content: space-between !important;
+
+        width: 100% !important;
+        min-width: 0 !important;
+
+        gap: 3mm !important;
+        margin: 10px 0 !important;
+
+        text-align: left !important;
+    }
+
+    /* Label dan nama produk */
+    .receipt-paper .receipt-line > :first-child {
+        display: block !important;
+
+        flex: 1 1 auto !important;
+        width: auto !important;
+        min-width: 0 !important;
+
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+        word-break: normal !important;
+
+        text-align: left !important;
+    }
+
+    /* Harga dan nilai transaksi */
+    .receipt-paper .receipt-line > :last-child {
+        display: block !important;
+
+        flex: 0 0 auto !important;
+        width: auto !important;
+
+        white-space: nowrap !important;
+        word-break: normal !important;
+
+        text-align: right !important;
+    }
+
+    /* Daftar produk */
+    #receipt-items {
+        display: block !important;
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        overflow: visible !important;
+    }
+
+    /* Garis pemisah */
+    .receipt-dash {
+        display: block !important;
+        width: 100% !important;
+    }
+
+    /* Mencegah satu baris transaksi terpotong */
+    .receipt-line {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
+    /* Footer */
+    .receipt-thanks {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    .receipt-paper .receipt-transaction {
+    flex-wrap: nowrap !important;
+    align-items: flex-start !important;
+    }
+
+    .receipt-paper .receipt-transaction > :first-child {
+        flex: 0 0 auto !important;
+        white-space: nowrap !important;
+    }
+
+    .receipt-paper .receipt-transaction > :last-child {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+        text-align: right !important;
+    }
+}

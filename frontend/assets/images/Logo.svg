@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1059 1052" role="img" aria-labelledby="title desc">
+  <title id="title">Logo ARTHA</title>
+  <desc id="desc">Logo vektor ARTHA dengan latar navy, simbol putih, dan dua bidang kuning.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12347F"/>
+      <stop offset="52%" stop-color="#123B9D"/>
+      <stop offset="100%" stop-color="#09245F"/>
+    </linearGradient>
+    <linearGradient id="whiteMark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8F9FC"/>
+    </linearGradient>
+    <linearGradient id="yellowMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C400"/>
+      <stop offset="100%" stop-color="#FFCF18"/>
+    </linearGradient>
+    <linearGradient id="yellowLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE34D"/>
+      <stop offset="100%" stop-color="#F5C928"/>
+    </linearGradient>
+  </defs>
+  <path d="M 65 62 L 33 101 L 16 133 L 5 167 L 0 199 L 0 851 L 5 883 L 18 923 L 37 957 L 64 989 L 89 1010 L 130 1033 L 167 1045 L 199 1050 L 819 1051 L 868 1049 L 917 1037 L 942 1026 L 962 1014 L 997 985 L 1017 961 L 1038 925 L 1052 883 L 1057 848 L 1057 200 L 1050 159 L 1035 120 L 1020 95 L 990 60 L 968 42 L 932 21 L 896 8 L 859 1 L 213 0 L 174 5 L 137 16 L 98 36 Z" fill="url(#navy)"/>
+  <path d="M 718 199 L 716 197 L 452 198 L 430 203 L 411 210 L 390 221 L 360 243 L 331 273 L 314 297 L 304 315 L 119 702 L 117 710 L 230 711 L 256 707 L 286 698 L 314 685 L 332 674 L 353 658 L 379 632 L 405 596 L 456 491 L 474 462 L 491 441 L 515 418 L 537 402 L 611 365 L 639 347 L 657 332 L 681 305 L 693 286 L 702 268 L 709 249 L 716 220 Z" fill="url(#whiteMark)"/>
+  <path d="M 869 391 L 867 389 L 651 390 L 631 394 L 602 404 L 575 418 L 551 435 L 537 447 L 517 468 L 504 485 L 490 507 L 417 656 L 320 842 L 320 845 L 413 846 L 438 843 L 474 831 L 495 820 L 519 803 L 544 779 L 560 759 L 622 656 L 637 637 L 662 612 L 676 601 L 695 589 L 711 581 L 755 564 L 786 547 L 806 532 L 825 513 L 842 490 L 857 459 L 866 426 Z" fill="url(#yellowMain)"/>
+  <path d="M 925 597 L 768 597 L 752 600 L 735 606 L 719 614 L 701 626 L 666 659 L 645 686 L 621 726 L 560 842 L 560 845 L 720 844 L 744 839 L 767 831 L 787 821 L 806 809 L 827 792 L 850 767 L 867 742 L 909 667 L 919 639 L 924 618 L 926 601 Z" fill="url(#yellowLight)"/>
+</svg>

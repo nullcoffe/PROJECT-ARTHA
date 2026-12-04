@@ -1,0 +1,192 @@
+
+/* =========================================================
+   ARTHA | UNIVERSAL WEB LAYOUT
+   Desktop dan Tablet
+========================================================= */
+
+
+/* =========================================================
+   1. GLOBAL LAYOUT
+========================================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    background: #F4F4F4;
+}
+
+
+/* =========================================================
+   2. DASHBOARD LAYOUT
+========================================================= */
+
+.dashboard-layout {
+    display: flex;
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   3. MAIN CONTENT
+   Lebar dan posisi harus sama dengan sidebar.
+========================================================= */
+
+.main-content {
+    flex: 1 1 auto;
+
+    /* Samakan ukuran dengan sidebar.css */
+    width: calc(100% - clamp(210px, 22vw, 280px));
+
+    min-width: 0;
+    min-height: 100vh;
+
+    /* Hilangkan jarak abu-abu antara sidebar dan konten */
+    margin-left: clamp(210px, 22vw, 280px);
+
+    padding: 28px clamp(24px, 3.2vw, 48px) 40px;
+
+    background-color: var(--color-background, #FFFDF0);
+}
+
+
+/* =========================================================
+   4. PAGE CONTAINER
+========================================================= */
+
+.page-container {
+    width: 100%;
+    max-width: 1440px;
+    min-width: 0;
+
+    margin: 0 auto;
+    padding: 0;
+}
+
+
+/* =========================================================
+   5. PAGE TITLE
+========================================================= */
+
+.page-title {
+    margin: 0 0 24px;
+
+    color: var(--color-primary);
+
+    font-family: var(--font-primary);
+    font-size: var(--text-page-title);
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   6. CONTENT SECTION
+========================================================= */
+
+.content-section {
+    width: 100%;
+    min-width: 0;
+
+    margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   7. CONTENT GRID
+========================================================= */
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+
+/* =========================================================
+   8. CONTENT FLEX
+========================================================= */
+
+.content-flex {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+/* =========================================================
+   9. TABLE CONTAINER
+========================================================= */
+
+.table-container,
+.shared-table-wrap {
+    width: 100%;
+    min-width: 0;
+
+    overflow-x: auto;
+
+    background: #FFFFFF;
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+
+/* =========================================================
+   10. TABLET LAYOUT
+   Lebar sidebar mengikuti sidebar.css.
+========================================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .main-content {
+        width: calc(100% - clamp(210px, 26.7vw, 280px));
+
+        margin-left: clamp(210px, 26.7vw, 280px);
+
+        padding: 24px 24px 32px;
+    }
+
+    .page-container {
+        padding: 0;
+    }
+
+    .content-grid {
+        gap: 12px;
+    }
+
+}
+
+
+/* =========================================================
+   11. SMALL DESKTOP
+========================================================= */
+
+@media (min-width: 1025px) {
+
+    .main-content {
+        width: calc(100% - clamp(210px, 22vw, 280px));
+
+        margin-left: clamp(210px, 22vw, 280px);
+    }
+
+}
+ 

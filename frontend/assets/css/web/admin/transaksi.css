@@ -1,0 +1,589 @@
+
+/* ==========================================
+   ARTHA - ADMIN TRANSAKSI WEB
+========================================== */
+
+.desktop-page-title {
+    display: block;
+}
+
+.mobile-page-title {
+    display: none;
+}
+
+/* KONTEN */
+.transaction-content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* HEADER WEB */
+@media (min-width: 769px) {
+
+    .main-content > .dashboard-header {
+        margin-bottom: 18px;
+    }
+
+    .dashboard-header .desktop-page-title {
+        color: var(--color-primary);
+        font-family: var(--font-primary);
+        font-size: clamp(1.7rem, 2.5vw, 2.2rem);
+        font-weight: 700;
+    }
+}
+
+/* ==========================================
+   CARD STATISTIK
+========================================== */
+
+.transaction-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px;
+
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.transaction-summary-card {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    min-height: 112px;
+    box-sizing: border-box;
+
+    padding: 18px 15px;
+
+    background: var(--color-white);
+    border: 1.5px solid var(--color-primary);
+    border-radius: 7px;
+}
+
+/* ICON CARD */
+.transaction-summary-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+    flex: 0 0 50px;
+}
+
+.transaction-summary-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    filter: brightness(0) saturate(100%)
+            invert(15%) sepia(61%)
+            saturate(1717%) hue-rotate(211deg)
+            brightness(88%) contrast(97%);
+}
+
+/* TEXT CARD */
+.transaction-summary-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.transaction-summary-info p {
+    margin: 0 0 4px;
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.transaction-summary-info h2 {
+    margin: 0;
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 2.3rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ==========================================
+   FILTER TRANSAKSI
+========================================== */
+
+.transaction-filters {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: start;
+    column-gap: 21px;
+
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+/* FIELD FILTER */
+.transaction-filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.transaction-filter-field label {
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: .72rem;
+    font-weight: 600;
+}
+
+.transaction-filter-field select {
+    width: 100%;
+    height: 33px;
+    padding: 0 12px;
+
+    color: var(--color-primary);
+    background: var(--color-white);
+
+    border: 1.5px solid var(--color-primary);
+    border-radius: 6px;
+
+    font-family: var(--font-primary);
+    font-size: .72rem;
+
+    cursor: pointer;
+}
+
+.transaction-filter-field select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+/* SEMUA PERIODE */
+.all-period-card {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 13px;
+    min-width: 0;
+    min-height: 72px;
+
+    padding: 12px 16px;
+
+    background: var(--color-white);
+    border: 1.5px solid var(--color-primary);
+    border-radius: 8px;
+}
+
+.all-period-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 43px;
+    flex: 0 0 39px;
+}
+
+.all-period-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    filter: brightness(0) saturate(100%)
+            invert(15%) sepia(61%)
+            saturate(1717%) hue-rotate(211deg)
+            brightness(88%) contrast(97%);
+}
+
+.all-period-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 2px;
+}
+
+.all-period-info strong {
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.all-period-info span {
+    color: #7180A5;
+    font-family: var(--font-primary);
+    font-size: .64rem;
+    line-height: 1.45;
+}
+
+/* ==========================================
+   DAFTAR TRANSAKSI
+========================================== */
+
+.transaction-list-section {
+    width: 100%;
+    min-width: 0;
+}
+
+/* LABEL */
+.transaction-list-heading {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 34px;
+    margin-bottom: 10px;
+    padding: 0 14px;
+
+    color: var(--color-primary);
+    background: var(--color-white);
+    border: 1px solid #E5EAF1;
+    border-radius: 8px;
+
+    box-shadow: 0 2px 4px rgba(0,0,0,.05);
+
+    font-family: var(--font-primary);
+    font-size: .68rem;
+    font-weight: 600;
+}
+
+/* TABEL */
+.transaction-table-card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+
+    background: var(--color-white);
+    border: 1px solid #E2E8F0;
+    border-radius: 11px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.04);
+}
+
+.transaction-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.transaction-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    color: #132341;
+    font-family: var(--font-primary);
+    font-size: .75rem;
+}
+
+/* HEADER TABEL */
+.transaction-table thead {
+    background: var(--admin-table-header);
+    color: var(--color-white);
+}
+
+.transaction-table th {
+    height: 40px;
+    padding: 0 20px;
+
+    text-align: left;
+    font-size: .7rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* ISI TABEL */
+.transaction-table td {
+    height: 45px;
+    padding: 0 20px;
+
+    border-bottom: 1px solid #EBEFF4;
+    font-size: .72rem;
+    white-space: nowrap;
+}
+
+.transaction-table tr:last-child td {
+    border-bottom: none;
+}
+
+.transaction-table td:first-child,
+.transaction-table td:last-child {
+    color: #142A50;
+    font-weight: 600;
+}
+
+/* INFORMASI KOSONG */
+.transaction-empty-state {
+    padding: 18px;
+    color: #7180A5;
+    font-family: var(--font-primary);
+    font-size: .72rem;
+    text-align: center;
+}
+
+
+/* ==========================================
+   DROPDOWN BULAN - SAMAKAN DENGAN TAHUN
+========================================== */
+
+.transaction-filter-field .transaction-month-trigger {
+    display: flex !important;
+    align-items: center !important;
+
+    width: 100% !important;
+    height: 33px !important;
+    min-height: 33px !important;
+    max-height: 33px !important;
+
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 0 12px !important;
+
+    color: var(--color-primary);
+    background: var(--color-white);
+
+    border: 1.5px solid var(--color-primary);
+    border-radius: 6px;
+
+    font-family: var(--font-primary);
+    font-size: .72rem;
+    line-height: normal;
+
+    text-decoration: none;
+    box-shadow: none;
+}
+
+/* Tanpa ikon panah tambahan */
+.transaction-filter-field .transaction-month-trigger::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* ==========================================
+   PAGINATION DAFTAR TRANSAKSI
+========================================== */
+
+.transaction-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: 100%;
+    padding: 17px 12px;
+
+    border-top: 1px solid #E5EAF1;
+    background: var(--color-white);
+}
+
+.transaction-page-numbers {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.transaction-page-number,
+.transaction-page-nav {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 36px;
+    height: 35px;
+    padding: 0 10px;
+
+    color: var(--color-primary);
+    background: var(--color-white);
+
+    border: 1px solid #DCE3EF;
+    border-radius: 7px;
+
+    font-family: var(--font-primary);
+    font-size: .7rem;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.transaction-page-number.active {
+    color: var(--color-white);
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.transaction-page-number:disabled,
+.transaction-page-nav:disabled {
+    color: #AAB4C5;
+    background: #F7F8FA;
+    cursor: not-allowed;
+}
+/* ==========================================
+   FIX JUDUL DAFTAR TRANSAKSI
+   POLOS TANPA TAMPILAN BUTTON
+========================================== */
+
+.transaction-list-heading {
+    display: block !important;
+
+    width: 100% !important;
+    min-height: unset !important;
+    height: auto !important;
+
+    margin: 25px 0 13px !important;
+    padding: 0 !important;
+
+    color: var(--color-primary);
+    background: transparent !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Jika judul menggunakan elemen button */
+.transaction-list-heading button {
+    all: unset;
+    display: block;
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: default;
+}
+
+/* Judul */
+.transaction-list-heading h2 {
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--color-primary);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* FIX LAYOUT TABEL TRANSAKSI ADMIN */
+.transaction-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+}
+
+/* MEMBUAT DAFTAR TRANSAKSI MEMENUHI AREA KONTEN */
+.transaction-list-section {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    grid-column: 1 / -1 !important;
+    align-self: stretch !important;
+}
+
+/* MEMBUAT KARTU TABEL MEMANJANG */
+.transaction-table-card {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    box-sizing: border-box;
+}
+
+/* MEMASTIKAN TABEL MENGIKUTI LEBAR KARTU */
+.transaction-table-wrapper {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    overflow-x: auto;
+}
+
+/* UKURAN TABEL */
+.transaction-table {
+    width: 100% !important;
+    min-width: 700px;
+    table-layout: auto;
+    border-collapse: collapse;
+}
+
+/* RESPONSIVE TABEL */
+@media (max-width: 768px) {
+    .transaction-table-card {
+        width: 100%;
+    }
+
+    .transaction-table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .transaction-table {
+        min-width: 650px;
+    }
+}
+
+/* EMPTY STATE TRANSAKSI */
+.transaction-empty-state {
+    padding: 25px 18px !important;
+    color: #7180A5;
+    font-family: var(--font-primary);
+    font-size: .8rem;
+    text-align: center;
+}
+
+/* BULAN YANG TIDAK TERSEDIA */
+.month-popup-option[hidden] {
+    display: none !important;
+}
+
+.month-popup-option input:disabled {
+    cursor: not-allowed;
+}
+
+.transaction-month-trigger[aria-disabled="true"] {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* Menampilkan semua pilihan bulan */
+.month-popup-option[hidden] {
+    display: flex !important;
+}
+
+/* Menandai bulan yang tidak memiliki transaksi */
+.month-popup-option.month-unavailable {
+    opacity: 0.4;
+    cursor: not-allowed;
+    background: #F2F4F8;
+}
+
+/* Menonaktifkan interaksi bulan yang tidak tersedia */
+.month-popup-option.month-unavailable input {
+    cursor: not-allowed;
+}
+
+/* Memastikan grid bulan tetap tiga kolom */
+.month-popup-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
