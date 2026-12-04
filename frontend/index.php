@@ -159,6 +159,7 @@
                             >
 
                             <button
+<<<<<<< HEAD
     type="button"
     class="login-password-toggle"
     aria-label="Tampilkan kata sandi"
@@ -186,6 +187,15 @@
               stroke-linecap="round"/>
     </svg>
 </button>
+=======
+                                type="button"
+                                class="login-password-toggle"
+                                aria-label="Tampilkan kata sandi"
+                                aria-pressed="false"
+                            >
+                                <!-- Ikon mata dikendalikan oleh JavaScript -->
+                            </button>
+>>>>>>> origin/BF
 
                         </div>
 

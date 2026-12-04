@@ -85,16 +85,35 @@ header('Expires: 0');
             <div class="profile-user-info">
 
                 <div class="profile-avatar">
+<<<<<<< HEAD
                     <img src="<?= artha_asset('../assets/icons/header/profile.svg') ?>" alt="Ikon pengguna">
+=======
+                    <img
+                        src="<?= artha_asset('../assets/icons/header/profile.svg') ?>"
+                        alt="Ikon pengguna"
+                    >
+>>>>>>> origin/BF
                 </div>
 
                 <div class="profile-user-detail">
 
+<<<<<<< HEAD
                     <strong>Nama Pengguna</strong>
 
                     <span>username</span>
 
                     <small class="profile-role">
+=======
+                    <strong id="profile-full-name">
+                        Memuat nama pengguna...
+                    </strong>
+
+                    <span id="profile-username">
+                        Memuat username...
+                    </span>
+
+                    <small class="profile-role" id="profile-role">
+>>>>>>> origin/BF
                         Kasir
                     </small>
 

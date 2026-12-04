@@ -28,6 +28,7 @@
     .sidebar { width:clamp(210px, 26.7vw, 280px); padding:24px 16px; }
     .sidebar-brand { margin-bottom:32px; }
 }
+<<<<<<< HEAD
 
 /* =====================================================
    ARTHA - SIDEBAR WEB COLOR & SIZE FIX
@@ -120,3 +121,5 @@
     }
 
 }
+=======
+>>>>>>> origin/BF

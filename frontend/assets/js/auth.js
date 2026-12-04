@@ -301,6 +301,7 @@ document.addEventListener(
         |--------------------------------------------------------------------------
         */
 
+<<<<<<< HEAD
         if (togglePassword && passwordInput) {
 
             togglePassword.type = "button";
@@ -335,6 +336,41 @@ document.addEventListener(
 
             });
         }
+=======
+        if (togglePassword) {
+
+            togglePassword.type =
+                "button";
+
+            togglePassword.addEventListener(
+                "click",
+                function () {
+
+                    const isVisible =
+                        passwordInput.type ===
+                        "text";
+
+                    passwordInput.type =
+                        isVisible
+                            ? "password"
+                            : "text";
+
+                    this.setAttribute(
+                        "aria-pressed",
+                        String(!isVisible)
+                    );
+
+                    this.setAttribute(
+                        "aria-label",
+                        isVisible
+                            ? "Tampilkan kata sandi"
+                            : "Sembunyikan kata sandi"
+                    );
+                }
+            );
+        }
+
+>>>>>>> origin/BF
         /*
         |--------------------------------------------------------------------------
         | Input Username

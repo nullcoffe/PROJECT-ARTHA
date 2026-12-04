@@ -1,6 +1,17 @@
 <?php require_once __DIR__ . '/../assets/cache-busting.php'; ?>
 
+<<<<<<< HEAD
 <?php // Halaman riwayat transaksi Admin ?>
+=======
+<?php // Halaman riwayat transaksi Admin 
+// Memuat sistem session dan pemeriksaan role
+require_once '../../backend/api/middleware/auth.php';
+
+// Hanya pengguna dengan role Admin yang boleh mengakses halaman ini
+artha_require_page_role(['admin']);
+?>
+
+>>>>>>> origin/BF
 <!DOCTYPE html>
 <html lang="id">
 <head>
