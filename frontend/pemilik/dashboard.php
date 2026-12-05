@@ -297,9 +297,6 @@ header('Expires: 0');
         </aside>
 
         <!-- Tombol hamburger -->
-<<<<<<< HEAD
-        
-=======
         <label for="sidebar-toggle"
                class="hamburger-btn"
                aria-label="Buka sidebar">
@@ -308,7 +305,6 @@ header('Expires: 0');
                  alt="">
 
         </label>
->>>>>>> origin/BF
 
         <!-- Overlay sidebar -->
         <label for="sidebar-toggle"
