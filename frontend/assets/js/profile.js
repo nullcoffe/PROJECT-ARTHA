@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-document.addEventListener("DOMContentLoaded", function () {
-=======
 
 document.addEventListener("DOMContentLoaded", function () {
     "use strict";
@@ -18,28 +15,10 @@ document.addEventListener("DOMContentLoaded", function () {
     // ==========================================
     // ELEMEN UBAH PASSWORD
     // ==========================================
->>>>>>> origin/BF
 
     const passwordInput = document.getElementById("new-password");
     const toggleButton = document.getElementById("toggle-password");
     const eyeIcon = document.getElementById("password-eye-icon");
-<<<<<<< HEAD
-
-    const popupToggle = document.getElementById("profile-popup-toggle");
-    const passwordExpand = document.getElementById("password-expand");
-
-    const passwordForm = document.querySelector(".profile-password-form");
-    const passwordFeedback = document.getElementById("password-feedback");
-
-    if (!passwordInput || !passwordForm) {
-        console.error("Form password tidak ditemukan.");
-        return;
-    }
-
-    // Mengatur tampilan pesan
-    function showFeedback(message, type) {
-
-=======
     const passwordExpand = document.getElementById("password-expand");
     const passwordForm = document.querySelector(".profile-password-form");
     const passwordFeedback = document.getElementById("password-feedback");
@@ -113,7 +92,6 @@ document.addEventListener("DOMContentLoaded", function () {
     // ==========================================
 
     function showFeedback(message, type) {
->>>>>>> origin/BF
         if (!passwordFeedback) {
             alert(message);
             return;
@@ -123,23 +101,15 @@ document.addEventListener("DOMContentLoaded", function () {
         passwordFeedback.className = "password-feedback " + type;
     }
 
-<<<<<<< HEAD
-    // Ikon password terlihat
-=======
     // ==========================================
     // IKON LIHAT PASSWORD
     // ==========================================
 
->>>>>>> origin/BF
     const eyeVisible = `
         <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/>
         <circle cx="12" cy="12" r="3"/>
     `;
 
-<<<<<<< HEAD
-    // Ikon password tersembunyi
-=======
->>>>>>> origin/BF
     const eyeHidden = `
         <path d="M3 3l18 18"/>
         <path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/>
@@ -147,20 +117,10 @@ document.addEventListener("DOMContentLoaded", function () {
         <path d="M6.2 6.2C3.5 8 2 12 2 12s3.6 7 10 7c1.2 0 2.3-.2 3.3-.6"/>
     `;
 
-<<<<<<< HEAD
-    // Mengatur visibilitas password
-    function updatePasswordVisibility(visible) {
-
-        passwordInput.type = visible ? "text" : "password";
-
-        if (toggleButton) {
-
-=======
     function updatePasswordVisibility(visible) {
         passwordInput.type = visible ? "text" : "password";
 
         if (toggleButton) {
->>>>>>> origin/BF
             toggleButton.setAttribute(
                 "aria-pressed",
                 String(visible)
@@ -177,32 +137,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-<<<<<<< HEAD
-    // Event klik tombol tampilkan password
-    if (toggleButton && eyeIcon) {
-
-        toggleButton.addEventListener("click", function () {
-
-            const isVisible = passwordInput.type === "text";
-
-            updatePasswordVisibility(!isVisible);
-
-        });
-    }
-
-    // Validasi form password
-    passwordForm.noValidate = true;
-
-    passwordForm.addEventListener("submit", function (event) {
-
-        event.preventDefault();
-
-        const newPassword = passwordInput.value;
-
-        // Validasi password kosong
-        if (newPassword.trim() === "") {
-
-=======
     // ==========================================
     // EVENT TOMBOL LIHAT PASSWORD
     // ==========================================
@@ -225,7 +159,6 @@ document.addEventListener("DOMContentLoaded", function () {
         event.preventDefault();
 
         if (passwordInput.value.trim() === "") {
->>>>>>> origin/BF
             showFeedback(
                 "Password baru wajib diisi.",
                 "error"
@@ -235,21 +168,6 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
-<<<<<<< HEAD
-        // Validasi input berhasil, tetapi belum disimpan
-        showFeedback(
-            "Password berhasil diubah!.",
-            "info"
-        );
-
-        console.log("Validasi form ubah password berhasil.");
-
-    });
-
-    // Menghapus pesan ketika pengguna mengetik
-    passwordInput.addEventListener("input", function () {
-
-=======
         showFeedback(
             "Validasi password berhasil. Fitur penyimpanan password belum diaktifkan.",
             "info"
@@ -261,23 +179,10 @@ document.addEventListener("DOMContentLoaded", function () {
     // ==========================================
 
     passwordInput.addEventListener("input", function () {
->>>>>>> origin/BF
         if (passwordFeedback) {
             passwordFeedback.textContent = "";
             passwordFeedback.className = "password-feedback";
         }
-<<<<<<< HEAD
-
-    });
-
-    // Reset ketika popup profil ditutup
-    if (popupToggle) {
-
-        popupToggle.addEventListener("change", function () {
-
-            if (!this.checked) {
-
-=======
     });
 
     // ==========================================
@@ -287,7 +192,6 @@ document.addEventListener("DOMContentLoaded", function () {
     if (popupToggle) {
         popupToggle.addEventListener("change", function () {
             if (!this.checked) {
->>>>>>> origin/BF
                 passwordInput.value = "";
 
                 updatePasswordVisibility(false);
@@ -300,20 +204,6 @@ document.addEventListener("DOMContentLoaded", function () {
                     passwordFeedback.textContent = "";
                     passwordFeedback.className = "password-feedback";
                 }
-<<<<<<< HEAD
-
-            }
-
-        });
-    }
-
-    // Kondisi awal
-    updatePasswordVisibility(false);
-
-    console.log("Profile.js berhasil dimuat.");
-
-});
-=======
             }
         });
     }
@@ -322,4 +212,3 @@ document.addEventListener("DOMContentLoaded", function () {
 
     console.log("Profile.js berhasil dimuat.");
 });
->>>>>>> origin/BF

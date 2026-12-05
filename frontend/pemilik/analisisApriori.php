@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-<?php require_once __DIR__ . '/../assets/cache-busting.php'; ?>
-=======
 <?php require_once __DIR__ . '/../assets/cache-busting.php'; 
 
 // Memuat sistem session dan pemeriksaan role
@@ -10,7 +7,6 @@ require_once '../../backend/api/middleware/auth.php';
 artha_require_page_role(['pemilik']);
 
 ?>
->>>>>>> origin/BF
 
 <!DOCTYPE html>
 <html lang="id">
@@ -123,13 +119,9 @@ artha_require_page_role(['pemilik']);
         </aside>
 
         <!-- HAMBURGER -->
-<<<<<<< HEAD
-        
-=======
         <label for="sidebar-toggle" class="hamburger-btn">
             <img src="<?= artha_asset('../assets/icons/actions/hamburger.svg') ?>" alt="">
         </label>
->>>>>>> origin/BF
 
         <!-- OVERLAY SIDEBAR -->
         <label for="sidebar-toggle"
@@ -141,13 +133,7 @@ artha_require_page_role(['pemilik']);
             <!-- HEADER -->
             <header class="dashboard-header">
 
-<<<<<<< HEAD
-                <div class="header-left"><label for="sidebar-toggle" class="hamburger-btn">
-            <img src="<?= artha_asset('../assets/icons/actions/hamburger.svg') ?>" alt="">
-        </label><h1>Analisis Apriori</h1></div>
-=======
                 <h1>Analisis Apriori</h1>
->>>>>>> origin/BF
 
                 <div class="header-right">
 

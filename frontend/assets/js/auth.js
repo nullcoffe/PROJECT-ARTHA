@@ -301,42 +301,6 @@ document.addEventListener(
         |--------------------------------------------------------------------------
         */
 
-<<<<<<< HEAD
-        if (togglePassword && passwordInput) {
-
-            togglePassword.type = "button";
-
-            // Kondisi awal: password tersembunyi
-            passwordInput.type = "password";
-
-            togglePassword.setAttribute("aria-pressed", "false");
-            togglePassword.setAttribute(
-                "aria-label",
-                "Tampilkan kata sandi"
-            );
-
-            togglePassword.addEventListener("click", function () {
-
-                const isVisible = passwordInput.type === "text";
-                const nextVisible = !isVisible;
-
-                passwordInput.type = nextVisible ? "text" : "password";
-
-                this.setAttribute(
-                    "aria-pressed",
-                    String(nextVisible)
-                );
-
-                this.setAttribute(
-                    "aria-label",
-                    nextVisible
-                        ? "Sembunyikan kata sandi"
-                        : "Tampilkan kata sandi"
-                );
-
-            });
-        }
-=======
         if (togglePassword) {
 
             togglePassword.type =
@@ -370,7 +334,6 @@ document.addEventListener(
             );
         }
 
->>>>>>> origin/BF
         /*
         |--------------------------------------------------------------------------
         | Input Username

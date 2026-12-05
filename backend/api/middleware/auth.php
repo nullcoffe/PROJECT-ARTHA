@@ -15,11 +15,7 @@ function artha_start_session()
     ini_set('session.use_strict_mode', '1');
 
     session_set_cookie_params([
-<<<<<<< HEAD
-        'lifetime' => 0,
-=======
         'lifetime' => 600,
->>>>>>> origin/BF
         'path' => '/',
         'secure' => $isHttps,
         'httponly' => true,
@@ -131,20 +127,10 @@ function artha_logout_session()
     session_destroy();
 }
 
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/BF
 function artha_require_page_role(array $allowedRoles)
 {
     artha_start_session();
 
-<<<<<<< HEAD
-    /*
-     * Jika tidak ada session user,
-     * berarti belum login.
-     */
-=======
     // Mencegah halaman terlindungi tersimpan di cache browser.
     if (!headers_sent()) {
         header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
@@ -153,7 +139,6 @@ function artha_require_page_role(array $allowedRoles)
     }
 
     // 1. Periksa apakah pengguna sudah login.
->>>>>>> origin/BF
     if (
         !isset($_SESSION['user']) ||
         !is_array($_SESSION['user'])
@@ -162,22 +147,6 @@ function artha_require_page_role(array $allowedRoles)
         exit;
     }
 
-<<<<<<< HEAD
-    /*
-     * Ambil role dari session.
-     */
-    $userRole = strtolower(
-        trim(
-            (string) (
-                $_SESSION['user']['peran'] ?? ''
-            )
-        )
-    );
-
-    /*
-     * Normalisasi role yang diizinkan.
-     */
-=======
     // 2. Ambil role pengguna dari session.
     $user = $_SESSION['user'];
 
@@ -186,7 +155,6 @@ function artha_require_page_role(array $allowedRoles)
     );
 
     // 3. Normalisasi role yang diperbolehkan.
->>>>>>> origin/BF
     $allowedRoles = array_map(
         function ($role) {
             return strtolower(trim((string) $role));
@@ -194,28 +162,11 @@ function artha_require_page_role(array $allowedRoles)
         $allowedRoles
     );
 
-<<<<<<< HEAD
-    /*
-     * Jika role tidak sesuai,
-     * jangan izinkan halaman dibuka.
-     */
-=======
     // 4. Periksa kesesuaian role.
->>>>>>> origin/BF
     if (
         $userRole === '' ||
         !in_array($userRole, $allowedRoles, true)
     ) {
-<<<<<<< HEAD
-        header('Location: /artha/frontend/index.php');
-        exit;
-    }
-
-    /*
-     * Role valid → halaman boleh dibuka.
-     */
-    return $_SESSION['user'];
-=======
         http_response_code(403);
 
         // Nama role untuk ditampilkan pada popup.
@@ -313,5 +264,4 @@ function artha_require_page_role(array $allowedRoles)
 
     // 5. Role sesuai, halaman boleh diakses.
     return $user;
->>>>>>> origin/BF
 }

@@ -159,35 +159,6 @@
                             >
 
                             <button
-<<<<<<< HEAD
-    type="button"
-    class="login-password-toggle"
-    aria-label="Tampilkan kata sandi"
-    aria-pressed="false"
->
-    <svg class="login-eye-icon"
-         viewBox="0 0 24 24"
-         xmlns="http://www.w3.org/2000/svg"
-         aria-hidden="true">
-        <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"/>
-        <circle cx="12" cy="12" r="3"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"/>
-        <path class="login-eye-slash"
-              d="M3 3L21 21"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"/>
-    </svg>
-</button>
-=======
                                 type="button"
                                 class="login-password-toggle"
                                 aria-label="Tampilkan kata sandi"
@@ -195,7 +166,6 @@
                             >
                                 <!-- Ikon mata dikendalikan oleh JavaScript -->
                             </button>
->>>>>>> origin/BF
 
                         </div>
 

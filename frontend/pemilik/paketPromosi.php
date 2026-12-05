@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-<?php require_once __DIR__ . '/../assets/cache-busting.php'; ?>
-=======
 <?php require_once __DIR__ . '/../assets/cache-busting.php'; 
 
 // Memuat sistem session dan pemeriksaan role
@@ -9,7 +6,6 @@ require_once '../../backend/api/middleware/auth.php';
 // Hanya pengguna dengan role Pemilik yang boleh mengakses halaman ini
 artha_require_page_role(['pemilik']);
 ?>
->>>>>>> origin/BF
 
 <!DOCTYPE html>
 <html lang="id">
@@ -140,9 +136,6 @@ artha_require_page_role(['pemilik']);
         </aside>
 
         <!-- Tombol sidebar mobile -->
-<<<<<<< HEAD
-        
-=======
         <label for="sidebar-toggle"
                class="hamburger-btn"
                aria-label="Buka sidebar">
@@ -151,7 +144,6 @@ artha_require_page_role(['pemilik']);
                  alt="">
 
         </label>
->>>>>>> origin/BF
 
         <!-- Overlay sidebar -->
         <label for="sidebar-toggle"
@@ -165,18 +157,7 @@ artha_require_page_role(['pemilik']);
             <!-- Header -->
             <header class="dashboard-header">
 
-<<<<<<< HEAD
-                <div class="header-left"><label for="sidebar-toggle"
-               class="hamburger-btn"
-               aria-label="Buka sidebar">
-
-            <img src="<?= artha_asset('../assets/icons/actions/hamburger.svg') ?>"
-                 alt="">
-
-        </label><h1>Rekomendasi Paket Promosi</h1></div>
-=======
                 <h1>Rekomendasi Paket Promosi</h1>
->>>>>>> origin/BF
 
                 <div class="header-right">
 

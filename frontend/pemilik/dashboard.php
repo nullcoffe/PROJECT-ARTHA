@@ -84,27 +84,15 @@ header('Expires: 0');
 
                 <div class="profile-avatar">
 
-<<<<<<< HEAD
-                    <img src="<?= artha_asset('../assets/icons/header/profile.svg') ?>"
-                         alt="Ikon pengguna">
-=======
                     <img
                         src="<?= artha_asset('../assets/icons/header/profile.svg') ?>"
                         alt="Ikon pengguna"
                     >
->>>>>>> origin/BF
 
                 </div>
 
                 <div class="profile-user-detail">
 
-<<<<<<< HEAD
-                    <strong>Nama Pengguna</strong>
-
-                    <span>username</span>
-
-                    <small class="profile-role">
-=======
                     <strong id="profile-full-name">
                         Memuat nama pengguna...
                     </strong>
@@ -114,7 +102,6 @@ header('Expires: 0');
                     </span>
 
                     <small class="profile-role" id="profile-role">
->>>>>>> origin/BF
                         Pemilik
                     </small>
 
@@ -335,18 +322,7 @@ header('Expires: 0');
             <!-- Header -->
             <header class="dashboard-header">
 
-<<<<<<< HEAD
-                <div class="header-left"><label for="sidebar-toggle"
-               class="hamburger-btn"
-               aria-label="Buka sidebar">
-
-            <img src="<?= artha_asset('../assets/icons/actions/hamburger.svg') ?>"
-                 alt="">
-
-        </label><h1>Dashboard Pemilik</h1></div>
-=======
                 <h1>Dashboard Pemilik</h1>
->>>>>>> origin/BF
 
                 <div class="header-right">
 
@@ -674,10 +650,7 @@ header('Expires: 0');
     <script src="<?= artha_asset('../assets/js/navigation.js') ?>" defer></script>
     <script src="<?= artha_asset('../assets/js/api.js') ?>" defer></script>
     <script src="<?= artha_asset('../assets/js/config.js') ?>" defer></script>
-<<<<<<< HEAD
-=======
     <script src="<?= artha_asset('../assets/js/profile.js') ?>" defer></script>
->>>>>>> origin/BF
 
 </body>
 </html>

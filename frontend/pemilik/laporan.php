@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-<?php require_once __DIR__ . '/../assets/cache-busting.php'; ?>
-=======
 <?php require_once __DIR__ . '/../assets/cache-busting.php'; 
 
 // Memuat sistem session dan pemeriksaan role
@@ -10,7 +7,6 @@ require_once '../../backend/api/middleware/auth.php';
 artha_require_page_role(['pemilik']);
 
 ?>
->>>>>>> origin/BF
 
 <!DOCTYPE html>
 <html lang="id">

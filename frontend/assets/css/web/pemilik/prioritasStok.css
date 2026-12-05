@@ -4,14 +4,10 @@
    WEB CONTENT
 ===================================================== */
 
-<<<<<<< HEAD
-/* AREA KONTEN */
-=======
 /* =====================================================
    1. AREA KONTEN
 ===================================================== */
 
->>>>>>> origin/BF
 .owner-stock-content {
     width: 100%;
     max-width: 100%;
@@ -19,11 +15,7 @@
 }
 
 /* =====================================================
-<<<<<<< HEAD
-   1. KARTU STATISTIK
-=======
    2. KARTU STATISTIK
->>>>>>> origin/BF
 ===================================================== */
 
 .stock-statistics {
@@ -53,11 +45,7 @@
     box-shadow: var(--shadow-soft);
 }
 
-<<<<<<< HEAD
-/* LABEL STATISTIK */
-=======
 /* Label statistik */
->>>>>>> origin/BF
 .stock-stat-card p {
     margin: 0 0 3px;
 
@@ -68,11 +56,7 @@
     line-height: 1.4;
 }
 
-<<<<<<< HEAD
-/* ANGKA STATISTIK */
-=======
 /* Angka statistik */
->>>>>>> origin/BF
 .stock-stat-card h2 {
     margin: 0;
 
@@ -84,11 +68,7 @@
 }
 
 /* =====================================================
-<<<<<<< HEAD
-   2. TABEL PRIORITAS STOK
-=======
    3. KARTU TABEL PRIORITAS
->>>>>>> origin/BF
 ===================================================== */
 
 .stock-table-card {
@@ -102,22 +82,15 @@
     border-radius: var(--radius-md);
 }
 
-<<<<<<< HEAD
-=======
 /* =====================================================
    4. PEMBUNGKUS TABEL
 ===================================================== */
 
->>>>>>> origin/BF
 .stock-table-wrapper {
     width: 100%;
     overflow-x: auto;
 }
 
-<<<<<<< HEAD
-.stock-table {
-    width: 100%;
-=======
 /* =====================================================
    5. TABEL
 ===================================================== */
@@ -125,7 +98,6 @@
 .stock-table {
     width: 100%;
 
->>>>>>> origin/BF
     border-collapse: collapse;
     border-spacing: 0;
 
@@ -135,11 +107,7 @@
     text-align: left;
 }
 
-<<<<<<< HEAD
-/* HEADER TABEL */
-=======
 /* Header tabel */
->>>>>>> origin/BF
 .stock-table thead {
     color: var(--color-white);
     background: var(--color-primary);
@@ -162,11 +130,7 @@
     border-radius: 0 6px 0 0;
 }
 
-<<<<<<< HEAD
-/* ISI TABEL */
-=======
 /* Isi tabel */
->>>>>>> origin/BF
 .stock-table td {
     height: 43px;
     padding: 10px 17px;
@@ -177,8 +141,6 @@
 
     border-bottom: 1px solid #E5EAF1;
 }
-<<<<<<< HEAD
-=======
 
 /* Hover baris */
 .stock-table tbody tr:hover:not(.no-apriori-result) {
@@ -223,4 +185,3 @@
     }
 
 }
->>>>>>> origin/BF
