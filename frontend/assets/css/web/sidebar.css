@@ -1,0 +1,30 @@
+/* ARTHA - UNIVERSAL DESKTOP SIDEBAR */
+.sidebar {
+    position:fixed; inset:0 auto 0 0; z-index:1000;
+    display:flex; flex-direction:column;
+    width:clamp(210px,22vw,280px); height:100vh; height:100dvh;
+    padding:28px 22px; overflow-x:hidden; overflow-y:auto;
+    color:#fff; background:#071A40;
+}
+.sidebar-brand { display:flex; align-items:center; width:100%; min-height:52px; margin:0 0 42px; }
+.brand-left { display:flex; align-items:center; gap:12px; width:100%; min-width:0; text-decoration:none; }
+.brand-logo { display:block; width:52px; height:52px; flex:0 0 52px; padding:3px; object-fit:contain; background:#fff; border-radius:12px; }
+.brand-title { color:#fff; font:700 20px var(--font-primary); white-space:nowrap; }
+.sidebar-nav { display:flex; flex-direction:column; width:100%; gap:12px; }
+.sidebar-nav .nav-item {
+    display:flex; align-items:center; gap:13px; width:100%; min-height:48px;
+    padding:0 12px; color:#fff; background:transparent; border:1px solid transparent;
+    border-radius:9px; text-decoration:none; font:500 14px var(--font-primary);
+}
+.sidebar-nav .nav-item span { flex:1; min-width:0; white-space:nowrap; }
+.sidebar-nav .nav-icon { display:block; width:20px; height:20px; flex:0 0 20px; object-fit:contain; filter:brightness(0) invert(1); }
+.sidebar-nav .nav-item.active { color:#F2C532; background:rgba(242,197,50,.13); border-color:#F2C532; }
+.sidebar-nav .nav-item.active .nav-icon { filter:brightness(0) saturate(100%) invert(77%) sepia(95%) saturate(1000%) hue-rotate(2deg) brightness(105%); }
+.sidebar-nav .nav-item.logout { margin-top:10px; font-weight:700; }
+.sidebar-nav .nav-item:hover { background:rgba(255,255,255,.08); }
+.sidebar-nav .nav-item.active:hover { background:rgba(242,197,50,.13); }
+.sidebar-toggle,.sidebar-checkbox,.sidebar-overlay,.sidebar-backdrop,.sidebar-close,.close-sidebar-btn,.hamburger-btn { display:none; }
+@media (min-width:769px) and (max-width:1024px) {
+    .sidebar { width:clamp(210px, 26.7vw, 280px); padding:24px 16px; }
+    .sidebar-brand { margin-bottom:32px; }
+}

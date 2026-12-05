@@ -1,0 +1,637 @@
+
+/* Analisis Apriori - Mobile */
+
+@media (max-width: 768px) {
+
+    /* Judul halaman */
+
+    .apriori-page-header {
+        width: 100%;
+        margin-bottom: 14px;
+    }
+
+    .apriori-page-header h2 {
+        margin: 0;
+        color: var(--color-primary);
+        font-family: var(--font-primary);
+        font-size: 1.12rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    /* Kartu konfigurasi */
+
+    .apriori-config-card {
+        width: 100%;
+        min-width: 0;
+        padding: 14px 12px 13px;
+        background: var(--color-white);
+        border: 1px solid var(--color-border);
+        border-radius: 11px;
+        box-shadow: none;
+    }
+
+    .apriori-config-card > h2 {
+        margin: 0 0 15px;
+        color: var(--color-primary);
+        font-size: .88rem;
+        font-weight: 600;
+        line-height: 1.4;
+    }
+
+    /* Form konfigurasi */
+
+    .apriori-form {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 12px;
+    }
+
+    .apriori-field {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        gap: 5px;
+    }
+
+    .apriori-field label {
+        color: var(--color-primary);
+        font-family: var(--font-primary);
+        font-size: .68rem;
+        font-weight: 500;
+        line-height: 1.4;
+    }
+
+    /* Dropdown */
+
+    .apriori-select-wrap {
+        position: relative;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .apriori-select-wrap select {
+        display: block;
+        appearance: none;
+        -webkit-appearance: none;
+        width: 100%;
+        height: 42px;
+        padding: 0 36px 0 12px;
+        color: var(--color-primary);
+        background: var(--color-white);
+        border: 1px solid var(--color-primary);
+        border-radius: 6px;
+        font-family: var(--font-primary);
+        font-size: .72rem;
+        outline: none;
+        box-shadow: none;
+        cursor: pointer;
+        transition: background-color .2s ease;
+    }
+
+    .apriori-select-wrap select:invalid {
+        color: #8290AA;
+    }
+
+    .apriori-select-wrap select:hover {
+        background: #F3F4F6;
+    }
+
+    .apriori-select-wrap select:focus,
+    .apriori-select-wrap select:focus-visible {
+        background: var(--color-white);
+        outline: none;
+        box-shadow: none;
+    }
+
+    .apriori-chevron {
+        position: absolute;
+        top: 50%;
+        right: 15px;
+        width: 8px;
+        height: 8px;
+        border-right: 1.5px solid var(--color-primary);
+        border-bottom: 1.5px solid var(--color-primary);
+        transform: translateY(-70%) rotate(45deg);
+        pointer-events: none;
+    }
+
+    /* Input custom */
+
+    .apriori-custom-input {
+        width: 100%;
+        height: 40px;
+        margin-top: 6px;
+        padding: 0 12px;
+        border-radius: 6px;
+        font-size: .7rem;
+    }
+
+    /* Jumlah transaksi */
+
+    .apriori-transaction-value {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-width: 0;
+        height: 42px;
+        padding: 0 12px;
+        color: var(--color-primary);
+        background: var(--color-white);
+        border: 1px solid var(--color-primary);
+        border-radius: 6px;
+        font-family: var(--font-primary);
+        font-size: .72rem;
+        box-sizing: border-box;
+        transition: background-color .2s ease;
+    }
+
+    .apriori-transaction-value:hover {
+        background: #F3F4F6;
+    }
+
+    .apriori-transaction-value span {
+        display: none;
+    }
+
+    .apriori-transaction-value
+    .transaction-placeholder {
+        display: inline;
+        color: #8290AA;
+    }
+
+    .apriori-form:has(
+        #transaction-period option[value="2024"]:checked
+    ) .transaction-placeholder {
+        display: none;
+    }
+
+    .apriori-form:has(
+        #transaction-period option[value="2024"]:checked
+    ) .transaction-2024 {
+        display: inline;
+    }
+
+    .apriori-form:has(
+        #transaction-period option[value="2025"]:checked
+    ) .transaction-placeholder {
+        display: none;
+    }
+
+    .apriori-form:has(
+        #transaction-period option[value="2025"]:checked
+    ) .transaction-2025 {
+        display: inline;
+    }
+
+    .apriori-form:has(
+        #transaction-period option[value="2026"]:checked
+    ) .transaction-placeholder {
+        display: none;
+    }
+
+    .apriori-form:has(
+        #transaction-period option[value="2026"]:checked
+    ) .transaction-2026 {
+        display: inline;
+    }
+
+    /* Tombol jalankan analisis */
+
+    .apriori-action {
+        grid-column: 1;
+        display: flex;
+        justify-content: stretch;
+        align-items: center;
+        width: 100%;
+        margin-top: 3px;
+    }
+
+    .apriori-run-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 42px;
+        padding: 10px 14px;
+        color: var(--color-primary);
+        background: var(--color-white);
+        border: 1px solid var(--color-primary);
+        border-radius: 6px;
+        font-family: var(--font-primary);
+        font-size: .75rem;
+        font-weight: 600;
+        text-align: center;
+        cursor: pointer;
+        transition:
+            background-color .2s ease,
+            color .2s ease;
+    }
+
+    .apriori-run-button:hover {
+        color: var(--color-white);
+        background: var(--color-primary);
+    }
+
+    /* Informasi form */
+
+    .apriori-info {
+        margin: 10px 0 0;
+        color: var(--owner-table-header);
+        font-size: .59rem;
+        line-height: 1.5;
+    }
+
+    /* Kartu hasil analisis */
+
+    .apriori-result-card {
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        margin-top: 12px;
+        padding: 13px 10px;
+        background: var(--color-white);
+        border-radius: 11px;
+        box-shadow: none;
+    }
+
+    .apriori-result-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 4px;
+        margin-bottom: 11px;
+    }
+
+    .apriori-result-header h2 {
+        margin: 0;
+        color: var(--color-primary);
+        font-size: .83rem;
+        font-weight: 600;
+    }
+
+    .apriori-result-period {
+        color: var(--owner-table-header);
+        font-size: .59rem;
+    }
+
+    /* Legenda lift */
+
+    .apriori-lift-legend {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 10px;
+        font-size: .6rem;
+    }
+
+    .lift-color {
+        min-width: 35px;
+        padding: 5px 9px;
+        font-size: .61rem;
+    }
+
+    /* Tabel aturan asosiasi */
+
+    .apriori-table-wrapper {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+    }
+
+    .apriori-table,
+    .apriori-rules-table {
+        width: 850px;
+        min-width: 850px;
+        border-collapse: collapse;
+        table-layout: fixed;
+        color: var(--color-primary);
+        font-family: var(--font-primary);
+        font-size: .65rem;
+        text-align: left;
+    }
+
+    .apriori-table th,
+    .apriori-rules-table th {
+        padding: 11px 9px;
+        font-size: .65rem;
+        white-space: nowrap;
+    }
+
+    .apriori-table td,
+    .apriori-rules-table td {
+        padding: 11px 9px;
+        font-size: .65rem;
+        white-space: normal;
+        vertical-align: middle;
+    }
+
+    .apriori-rule-name {
+        line-height: 1.5;
+        font-size: .65rem;
+        overflow-wrap: break-word;
+    }
+
+    .apriori-itemset-badge {
+        padding: 4px 8px;
+        border-radius: 20px;
+        font-size: .61rem;
+        white-space: nowrap;
+    }
+
+    .lift-value {
+        min-width: 42px;
+        padding: 4px 8px;
+        font-size: .64rem;
+    }
+
+    /* Tombol detail */
+
+    .artha-detail-button {
+        width: 33px;
+        height: 33px;
+        border-radius: 7px;
+    }
+
+    .artha-detail-chevron {
+        width: 8px;
+        height: 8px;
+    }
+
+    /* Panel detail aturan */
+
+    .apriori-rules-table tr.artha-rule-detail > td {
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: none;
+        padding: 0 !important;
+        text-align: left !important;
+        white-space: normal !important;
+        background: #F5F7FC;
+    }
+
+    .artha-expand {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 12px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .artha-expand-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+
+    .artha-expand-header h3 {
+        margin: 0;
+        color: #142F78;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    .artha-expand-header > span {
+        color: #74829B;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .artha-expand-box {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin-bottom: 10px;
+        padding: 11px 12px;
+        background: #FFFFFF;
+        border: 1px solid #E2E8F2;
+        border-radius: 9px;
+        box-sizing: border-box;
+    }
+
+    .artha-expand-box:last-child {
+        margin-bottom: 0;
+    }
+
+    .artha-expand-box h4 {
+        margin: 0 0 10px;
+        color: #142F78;
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    /* Antecedent dan consequent */
+
+    .artha-rule-pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+        gap: 18px;
+    }
+
+    .artha-rule-pair > div {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        min-width: 0;
+    }
+
+    .artha-detail-label {
+        color: #78869C;
+        font-size: 11px;
+    }
+
+    .artha-rule-pair strong {
+        color: #253C60;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.5;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    /* Bukti transaksi */
+
+    .artha-evidence-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 14px;
+    }
+
+    .artha-evidence-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .artha-evidence-item span {
+        color: #78869C;
+        font-size: 11px;
+        line-height: 1.5;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .artha-evidence-item strong {
+        color: #142F78;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    /* Perhitungan Apriori */
+
+    .artha-calculation {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .artha-calc-row {
+        display: grid;
+        grid-template-columns: 100px minmax(0, 1fr);
+        align-items: center;
+        gap: 10px;
+        padding: 7px 0;
+        border-bottom: 1px solid #EDF0F5;
+    }
+
+    .artha-calc-row:first-child {
+        padding-top: 0;
+    }
+
+    .artha-calc-row:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    .artha-calc-row > span {
+        color: #263A5B;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .artha-calc-row p {
+        margin: 0;
+        color: #586780;
+        font-size: 12px;
+        line-height: 1.6;
+        white-space: normal;
+    }
+
+    .artha-calc-row strong {
+        color: #142F78;
+        font-weight: 700;
+    }
+
+    /* Interpretasi */
+
+    .artha-interpretation {
+        margin: 0;
+        color: #586780;
+        font-size: 12px;
+        line-height: 1.7;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    /* Pagination */
+
+    .apriori-pagination {
+        gap: 8px;
+        margin-top: 15px;
+    }
+
+    .apriori-page-numbers {
+        gap: 5px;
+    }
+
+    .apriori-page-button,
+    .apriori-page-number {
+        min-width: 30px;
+        height: 30px;
+        padding: 0 8px;
+        font-size: .64rem;
+        border-radius: 6px;
+    }
+
+    .apriori-pagination-info {
+        margin-top: 8px;
+        font-size: .59rem;
+    }
+
+    /* Modal Apriori */
+
+    .apriori-modal {
+        padding: 12px;
+    }
+
+    .apriori-modal-content {
+        width: 100%;
+        height: min(540px, 85vh);
+        border-radius: 11px;
+    }
+
+    .apriori-modal-close {
+        top: 7px;
+        right: 9px;
+    }
+}
+
+/* Layar kecil */
+
+@media (max-width: 380px) {
+
+    .apriori-config-card {
+        padding: 12px 9px;
+    }
+
+    .apriori-result-card {
+        padding: 12px 8px;
+    }
+
+    .apriori-page-header h2 {
+        font-size: 1.05rem;
+    }
+
+    .apriori-modal {
+        padding: 8px;
+    }
+
+    .artha-expand {
+        padding: 12px;
+    }
+
+    .artha-expand-box {
+        padding: 11px 12px;
+    }
+
+    .artha-evidence-grid {
+        gap: 14px;
+    }
+
+    .artha-evidence-item span {
+        font-size: 11px;
+    }
+
+    .artha-evidence-item strong {
+        font-size: 16px;
+    }
+}

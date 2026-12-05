@@ -1,0 +1,209 @@
+/* ================= FONT ================= */
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../../fonts/poppins-latin-400-normal.ttf?v=1794994180") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../../fonts/poppins-latin-500-normal.ttf?v=1794994180") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../../fonts/poppins-latin-600-normal.ttf?v=1794994180") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../../fonts/poppins-latin-700-normal.ttf?v=1794994180") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+
+/* ================= DESIGN TOKENS ================= */
+
+:root {
+
+  /* TYPOGRAPHY */
+  --font-primary: "Poppins", sans-serif;
+
+
+  /* BRAND & GLOBAL COLORS */
+  --color-sidebar: #001840;
+  --color-primary: #102A71;
+  --color-accent: #F5C400;
+  --color-background: #FFFDF0;
+  --color-white: #FFFFFF;
+
+  --color-border: #E2E8F0;
+  --color-icon: #334155;
+
+
+  /* SIDEBAR */
+  --sidebar-bg: #001840;
+  --sidebar-text: #FFFFFF;
+
+  --sidebar-active-text: #F5C400;
+  --sidebar-active-icon: #F5C400;
+
+  --sidebar-active-bg: rgba(245, 196, 0, 0.15);
+  --sidebar-hover-bg: rgba(245, 196, 0, 0.10);
+
+
+  /* OWNER */
+  --owner-text: #102A71;
+  --owner-table-header: #657391;
+  --owner-role-badge: rgba(244, 196, 48, 0.20);
+
+
+  /* ADMIN */
+  --admin-table-header: #091B3A;
+  --admin-button: #081B3A;
+  --admin-add-icon: #334155;
+
+
+  /* CASHIER */
+  --cashier-table-header: #E2E8F0;
+  --cashier-button: #102A71;
+  --cashier-role-badge: rgba(9, 27, 58, 0.10);
+
+  --cashier-history-text: #0A192F;
+  --cashier-search-placeholder: #334155;
+
+
+  /* STATUS */
+  --color-success: #0D824D;
+  --color-warning: #92400E;
+  --color-danger: #DC2626;
+
+
+  /* CHARTS */
+  --chart-yellow: linear-gradient(
+    180deg,
+    #F3C200,
+    #DCAD00
+  );
+
+  --chart-blue: linear-gradient(
+    180deg,
+    #22489A,
+    #132F78
+  );
+
+
+  /* ================= LAYOUT SIZES ================= */
+
+  /* Sidebar Desktop */
+  --sidebar-width: 21.9%;
+--sidebar-min-width: 200px;
+--sidebar-max-width: 260px;
+
+  --sidebar-padding-x: 8%;
+  --sidebar-padding-y: 4%;
+
+  --sidebar-logo-size: 48px;
+  --sidebar-icon-size: 18px;
+
+  --sidebar-item-height: 36px;
+  --sidebar-menu-gap: 10px;
+
+
+  /* Header */
+  --header-height: 72px;
+  --header-mobile-height: 56px;
+
+  --profile-size: 40px;
+  --profile-size-mobile: 28px;
+
+
+  /* Main Content */
+  --content-padding-x: 3%;
+  --content-padding-y: 3%;
+
+  --content-inner-padding-x: 2.5%;
+
+  --content-mobile-padding-x: 4.5%;
+  --content-mobile-padding-y: 0;
+
+  --content-section-gap: 20px;
+
+
+  /* Mobile Sidebar */
+  --sidebar-mobile-width: min(78vw, 300px);
+
+
+  /* ================= TYPOGRAPHY SCALE ================= */
+
+  --text-xs: 0.625rem;
+  --text-sm: 0.75rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+
+  --text-page-title: clamp(1.5rem, 2.2vw, 2rem);
+
+
+  /* ================= GENERAL COMPONENTS ================= */
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --shadow-soft: 0 4px 18px rgba(16, 42, 113, 0.06);
+
+
+  /* ================= OVERLAY & LAYER ================= */
+
+  --color-overlay: rgba(0, 0, 0, 0.42);
+
+  --z-overlay: 900;
+  --z-sidebar: 1000;
+  --z-popup: 1200;
+
+
+  /* ================= TRANSITION ================= */
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+
+}
+
+
+/* ================= TABLET ================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  :root {
+    --sidebar-width: 22%;
+    --content-padding-x: 2.5%;
+    --content-inner-padding-x: 2%;
+  }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+  :root {
+    --content-mobile-padding-x: 4.5%;
+    --content-section-gap: 16px;
+  }
+
+}

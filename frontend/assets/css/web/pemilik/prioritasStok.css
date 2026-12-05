@@ -1,0 +1,187 @@
+
+/* =====================================================
+   ARTHA | PEMILIK - PRIORITAS PENAMBAHAN STOK
+   WEB CONTENT
+===================================================== */
+
+/* =====================================================
+   1. AREA KONTEN
+===================================================== */
+
+.owner-stock-content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* =====================================================
+   2. KARTU STATISTIK
+===================================================== */
+
+.stock-statistics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+
+    width: 92%;
+    margin: 0 auto 26px;
+}
+
+.stock-stat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 148px;
+
+    padding: 20px 32px;
+
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+}
+
+/* Label statistik */
+.stock-stat-card p {
+    margin: 0 0 3px;
+
+    color: #71809A;
+    font-family: var(--font-primary);
+    font-size: .95rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* Angka statistik */
+.stock-stat-card h2 {
+    margin: 0;
+
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 4.2rem;
+    font-weight: 700;
+    line-height: 1.05;
+}
+
+/* =====================================================
+   3. KARTU TABEL PRIORITAS
+===================================================== */
+
+.stock-table-card {
+    width: 92%;
+    min-width: 0;
+
+    margin: 0 auto;
+    padding: 19px 20px 16px;
+
+    background: var(--color-white);
+    border-radius: var(--radius-md);
+}
+
+/* =====================================================
+   4. PEMBUNGKUS TABEL
+===================================================== */
+
+.stock-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* =====================================================
+   5. TABEL
+===================================================== */
+
+.stock-table {
+    width: 100%;
+
+    border-collapse: collapse;
+    border-spacing: 0;
+
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: .8rem;
+    text-align: left;
+}
+
+/* Header tabel */
+.stock-table thead {
+    color: var(--color-white);
+    background: var(--color-primary);
+}
+
+.stock-table th {
+    height: 39px;
+    padding: 10px 17px;
+
+    font-size: .75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.stock-table th:first-child {
+    border-radius: 6px 0 0 0;
+}
+
+.stock-table th:last-child {
+    border-radius: 0 6px 0 0;
+}
+
+/* Isi tabel */
+.stock-table td {
+    height: 43px;
+    padding: 10px 17px;
+
+    color: #24324B;
+    font-size: .78rem;
+    font-weight: 400;
+
+    border-bottom: 1px solid #E5EAF1;
+}
+
+/* Hover baris */
+.stock-table tbody tr:hover:not(.no-apriori-result) {
+    background: #FAFBFD;
+}
+
+/* =====================================================
+   6. KONDISI KOSONG
+===================================================== */
+
+.stock-table .empty-state-cell {
+    height: 70px;
+    padding: 20px 25px;
+
+    color: #293957;
+    text-align: center;
+    font-family: var(--font-primary);
+    font-size: .85rem;
+    font-weight: 400;
+
+    border-bottom: 1px solid #E5EAF1;
+}
+
+/* =====================================================
+   7. LABEL PRIORITAS
+===================================================== */
+
+.stock-priority.highest {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+/* =====================================================
+   8. RESPONSIVE DESKTOP
+===================================================== */
+
+@media (min-width: 1200px) {
+
+    .stock-statistics,
+    .stock-table-card {
+        width: 92%;
+    }
+
+}
