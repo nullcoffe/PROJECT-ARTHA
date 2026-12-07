@@ -1,0 +1,117 @@
+/* =====================================
+   ARTHA - HEADER MOBILE BERSAMA
+   Admin, Kasir, Pemilik
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER BARIS PERTAMA */
+    .dashboard-header {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+        min-height: 48px !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 0 20px !important;
+        gap: 10px !important;
+    }
+
+    /* BAGIAN HAMBURGER */
+    .dashboard-header .header-left {
+        display: flex !important;
+        align-items: center !important;
+        flex: 0 0 auto !important;
+        min-width: 40px !important;
+    }
+
+    .dashboard-header .hamburger-btn {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        position: static !important;
+        cursor: pointer;
+    }
+
+    .dashboard-header .hamburger-btn img {
+        width: 26px !important;
+        height: 26px !important;
+        object-fit: contain !important;
+    }
+
+    /* SEMBUNYIKAN JUDUL DI HEADER */
+    .dashboard-header .header-left h1 {
+        display: none !important;
+    }
+
+    /* PROFIL SEBELAH KANAN */
+    .dashboard-header .header-right {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        flex: 0 0 auto !important;
+    }
+
+    .dashboard-header .user-profile,
+    .dashboard-header .admin-profile {
+        display: flex !important;
+        align-items: center !important;
+        gap: 9px !important;
+        margin: 0 !important;
+        white-space: nowrap !important;
+    }
+
+    .dashboard-header .profile-circle {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px !important;
+        border-radius: 50% !important;
+        background: #192D78 !important;
+    }
+
+    /* JUDUL HALAMAN BARIS KEDUA */
+    .mobile-page-title {
+        display: block !important;
+        width: 100% !important;
+        margin: 20px 0 24px !important;
+        padding: 0 !important;
+        color: #192D78 !important;
+        font-size: 28px !important;
+        font-weight: 700 !important;
+        line-height: 1.25 !important;
+    }
+
+}
+
+/* HP KECIL */
+@media screen and (max-width: 380px) {
+
+    .dashboard-header .user-profile span,
+    .dashboard-header .admin-profile span {
+        font-size: 14px !important;
+    }
+
+    .dashboard-header .profile-circle {
+        width: 36px !important;
+        height: 36px !important;
+        min-width: 36px !important;
+    }
+
+    .dashboard-header .hamburger-btn {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+}

@@ -296,15 +296,7 @@ header('Expires: 0');
 
         </aside>
 
-        <!-- Tombol hamburger -->
-        <label for="sidebar-toggle"
-               class="hamburger-btn"
-               aria-label="Buka sidebar">
 
-            <img src="<?= artha_asset('../assets/icons/actions/hamburger.svg') ?>"
-                 alt="">
-
-        </label>
 
         <!-- Overlay sidebar -->
         <label for="sidebar-toggle"
@@ -315,10 +307,23 @@ header('Expires: 0');
         <!-- Konten utama -->
         <main class="main-content">
 
-            <!-- Header -->
-            <header class="dashboard-header">
+<header class="dashboard-header">
 
-                <h1>Dashboard Pemilik</h1>
+    <div class="header-left">
+
+        <!-- Tombol hamburger -->
+        <label for="sidebar-toggle"
+               class="hamburger-btn"
+               aria-label="Buka sidebar">
+
+            <img src="<?= artha_asset('../assets/icons/actions/hamburger.svg') ?>"
+                 alt="">
+
+        </label>
+
+        <h1 class="desktop-page-title">Dashboard Pemilik</h1>
+
+    </div>
 
                 <div class="header-right">
 
@@ -341,6 +346,9 @@ header('Expires: 0');
                 </div>
 
             </header>
+            <h1 class="mobile-page-title">
+                Dashboard Pemilik
+            </h1>
 
             <!-- Konten dashboard -->
             <div class="page-container">

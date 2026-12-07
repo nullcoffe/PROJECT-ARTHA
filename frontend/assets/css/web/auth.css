@@ -157,7 +157,7 @@
     width: 100%;
 }
 
-.login-field > label {
+.login-field>label {
     color: #102A71;
     font-size: 11px;
     font-weight: 600;
@@ -173,7 +173,7 @@
     padding: 0 10px;
     border: 1px solid #102A71;
     border-radius: 5px;
-    background: #FFFFFF;
+    background: #0000;
     transition: background-color .18s ease, box-shadow .18s ease;
 }
 
@@ -510,7 +510,7 @@
         gap: 7px;
     }
 
-    .login-field > label {
+    .login-field>label {
         font-size: 15px;
     }
 
